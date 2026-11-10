@@ -22,8 +22,8 @@ jobs:
 
       - name: Executar testes unitários
         run: |
-          python -m unittest discover tests
+          python3 -m unittest discover tests
 
       - name: Validar arquivos Markdown com o linter PTS
         run: |
-          python scripts/pts_check.py --rigor pragmatico --formato agente SKILL.md README.md references/regras-de-escrita.md references/substituicoes.md examples/*.md
+          python3 scripts/pts_check.py --rigor pragmatico --formato agente SKILL.md README.md references/regras-de-escrita.md references/substituicoes.md examples/*.md
