@@ -6,7 +6,7 @@ Este arquivo tem seis partes:
 - Parte 2: substituições para estrangeirismos desnecessários
 - Parte 3: as 19 categorias de nomes técnicos
 - Parte 4: as 4 categorias de verbos técnicos
-- Parte 5: expressões prolixas e vícios de IA (Filtro Anti-Slop / Hermes)
+- Parte 5: expressões prolixas e vícios de IA (Filtro Anti-Slop)
 - Parte 6: termos técnicos permitidos no modo pragmático (software e agentes).
 
 ## Parte 1: Substituições para palavras e expressões frequentes
@@ -151,7 +151,7 @@ Regras para verbos técnicos:
 - Não transforme um verbo técnico em substantivo genérico (regra 1.13).
 - Você pode usar o particípio de um verbo técnico como adjetivo. Exemplo: "o furo alargado".
 
-## Parte 5: Expressões prolixas e vícios de IA (Filtro Anti-Slop / Hermes)
+## Parte 5: Expressões prolixas e vícios de IA (Filtro Anti-Slop)
 
 Em sistemas de agentes e documentação técnica, elimine saudações, clichês e preenchimentos vazios.
 

@@ -5,14 +5,14 @@ Esta ferramenta encontra violações das regras de escrita do PTS em texto ou Ma
 Ela usa somente a biblioteca padrão do Python 3.
 
 Uso:
-    python pts_check.py [--modo procedimento|descritivo|misto]
-                        [--rigor pragmatico|estrito]
-                        [--formato texto|json|agente]
-                        [--vocabulario CAMINHO]
-                        [--sem-vocabulario]
-                        ARQUIVO...
+    python3 pts_check.py [--modo procedimento|descritivo|misto]
+                         [--rigor pragmatico|estrito]
+                         [--formato texto|json|agente]
+                         [--vocabulario CAMINHO]
+                         [--sem-vocabulario]
+                         ARQUIVO...
 
-    type rascunho.txt | python pts_check.py --modo procedimento --formato agente
+    cat rascunho.txt | python3 pts_check.py --modo procedimento --formato agente
 
 A ferramenta ignora blocos de código, código em linha, URLs, citações e cabeçalho YAML.
 Diagramas Mermaid têm seus textos de nós e arestas validados conforme a Regra 10.2.
@@ -212,7 +212,7 @@ CADEIA_DE = re.compile(
     re.IGNORECASE,
 )
 
-# Regra 1.17: Filtro anti-slop e economia de tokens de IA (Hermes / Karpathy)
+# Regra 1.17: Filtro anti-slop e economia de tokens de IA
 SLOP_ABERTURA = re.compile(
     r"^(?:"
     r"certamente|"
@@ -649,7 +649,7 @@ def check_sentence(sent, mode, report, loc, rigor="pragmatico"):
     if ";" in sent:
         report.error(loc, "8.1", f"ponto e vírgula: \"{head}\". Escreva duas frases.")
 
-    # Regra 1.17: Filtro anti-slop e economia de tokens (Hermes / Karpathy)
+    # Regra 1.17: Filtro anti-slop e economia de tokens
     if contem_emoji(sent):
         report.error(loc, "1.17", f"emoji detectado: \"{head}\". Não use emojis em procedimentos ou comunicação técnica.")
 

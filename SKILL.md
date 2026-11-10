@@ -101,10 +101,10 @@ Os dois tipos têm limites diferentes. Não misture os dois tipos no mesmo pará
   - Coluna 2: Causa provável.
   - Coluna 3: Ação corretiva com verbo no imperativo.
 
-## Passo 7: Filtro anti-slop de modelos de linguagem (Regra Hermes)
+## Passo 7: Filtro anti-slop de modelos de linguagem (Regra anti-slop)
 
 Modelos de linguagem usam palavras vazias que consomem tokens e atrapalham a comunicação técnica.
-Em equipes de agentes no Hermes, elimine todos os vícios de linguagem:
+Em todo texto técnico e em mensagens entre agentes, elimine todos os vícios de linguagem:
 
 - Não use saudações ou cortesias: "Certamente!", "Com certeza!", "Olá!", "Com prazer!".
 - Não use clichês de transição: "Vale destacar que", "É importante notar que", "Cabe ressaltar que".
@@ -112,7 +112,7 @@ Em equipes de agentes no Hermes, elimine todos os vícios de linguagem:
 - Não use emojis em procedimentos técnicos ou mensagens entre agentes.
 - Comece direto com a resposta técnica e termine logo após o último passo.
 
-## Passo 8: Modo de comparação (Diff) e Protocolo para Agentes no Hermes
+## Passo 8: Modo de comparação (Diff) e protocolo de handoff entre agentes
 
 Ao revisar textos de usuários ou de outros agentes, apresente a alteração com justificativa:
 
@@ -120,7 +120,8 @@ Ao revisar textos de usuários ou de outros agentes, apresente a alteração com
 - Mostre o texto revisado em PTS.
 - Indique cada regra aplicada e o motivo da mudança.
 
-Ao transferir uma tarefa para outro agente no Hermes (handoff), use a estrutura de quatro campos:
+Ao transferir uma tarefa para outro agente (handoff), use a estrutura de quatro campos.
+Esta regra vale para qualquer sistema com vários agentes, por exemplo subagentes do Claude Code ou o Hermes Agent.
 
 - **Objetivo**: declare a meta em uma frase direta.
 - **Status**: informe o estado atual da tarefa.
@@ -139,8 +140,11 @@ A ferramenta de verificação tem dois níveis de rigor:
 Se você é um agente de inteligência artificial, opere neste ciclo fechado:
 
 1. Escreva o rascunho do texto técnico em PTS.
-2. Execute a ferramenta de verificação:
-   `python scripts/pts_check.py --rigor pragmatico --formato agente <arquivo>`
+2. Execute a ferramenta de verificação desta skill:
+   `python3 <pasta-da-skill>/scripts/pts_check.py --modo <procedimento|descritivo|misto> --rigor pragmatico --formato agente <arquivo>`
+   A `<pasta-da-skill>` é a pasta que contém este arquivo `SKILL.md`, e não a pasta do projeto do usuário.
+   Exemplo de uma instalação no Claude Code: `~/.claude/skills/portugues-tecnico-simplificado`.
+   Se o comando `python3` não existe, use `python`.
 3. Leia os erros apontados no relatório.
 4. Ajuste cada frase com erro: divida frases longas, remova gerúndios e elimine expressões prolixas.
 5. Verifique o texto de novo.
@@ -152,7 +156,7 @@ Se o seu ambiente não permite executar comandos, aplique a lista de verificaç�
 
 Depois de escrever, verifique o seu texto. Faça estes passos:
 
-1. Se você pode executar scripts, execute: `python scripts/pts_check.py --modo <procedimento|descritivo> --rigor pragmatico <arquivo>`.
+1. Se você pode executar scripts, execute o ciclo do Passo 10.
 2. Se você não pode executar scripts, revise o texto manualmente com a lista abaixo.
 3. Corrija cada erro.
 4. Verifique o texto de novo. Pare somente quando o texto não tiver erros.
@@ -180,7 +184,7 @@ Você também deve comparar as suas palavras com `references/vocabulario.md`.
 - `references/vocabulario.md`: o vocabulário recomendado, com classes gramaticais e formas irregulares.
 - `references/substituicoes.md`: substituições para palavras frequentes que o PTS não recomenda, e as categorias de nomes técnicos e de verbos técnicos.
 - `examples/antes-depois.md`: exemplos de texto antes e depois da mudança para PTS.
-- `examples/comunicacao-agentes-hermes.md`: exemplos de transferência entre agentes no Hermes, diagramas Mermaid e tabelas de diagnóstico.
+- `examples/comunicacao-agentes.md`: exemplos de transferência entre agentes, diagramas Mermaid e tabelas de diagnóstico.
 
 ## Base
 

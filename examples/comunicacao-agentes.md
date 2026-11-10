@@ -1,6 +1,7 @@
-# Exemplos: Comunicação de Agentes no Hermes
+# Exemplos: Comunicação entre agentes
 
-Este documento mostra padrões de escrita em PTS para equipes de agentes no Hermes.
+Este documento mostra padrões de escrita em PTS para equipes de agentes.
+Os padrões servem para qualquer sistema com vários agentes, por exemplo subagentes do Claude Code ou o Hermes Agent.
 Os exemplos cobrem mensagens de transferência, revisão em formato de comparação e diagramas técnicos.
 
 ## Exemplo 1: Transferência técnica entre agentes (Handoff)
@@ -9,7 +10,7 @@ Os exemplos cobrem mensagens de transferência, revisão em formato de comparaç
 
 > Olá! Certamente posso ajudar com a implantação do microsserviço. Vale destacar que executei todos os testes unitários com sucesso e o build da imagem Docker foi realizado sem nenhum erro. É importante notar que o cluster Kubernetes precisará de atenção especial, pois as variáveis de ambiente deveriam ser configuradas antes do deploy. Em suma, passei a tarefa para você. Fique à vontade para me chamar se precisar de qualquer ajuda!
 
-### Mensagem em PTS (Hermes)
+### Mensagem em PTS
 
 > ### Transferência Técnica: Microsserviço de Pagamentos
 > - **Objetivo**: Implantar o microsserviço no cluster de homologação.

@@ -17,7 +17,7 @@ As regras marcadas com **[PT]** não existem no ASD-STE100. Elas tratam de probl
 - Seção 8: Pontuação e contagem de palavras (regras 8.1 a 8.7)
 - Seção 9: Práticas de redação (regras 9.1 a 9.4)
 - Seção 10: Estruturas visuais e diagramas (regras 10.1 a 10.3)
-- Seção 11: Protocolo para agentes no Hermes (regras 11.1 a 11.3)
+- Seção 11: Protocolo para equipes de agentes (regras 11.1 a 11.3)
 - Recomendações gerais (RG-1 a RG-5)
 
 Nos exemplos, "Não PTS" mostra um texto incorreto. "PTS" mostra um texto correto.
@@ -75,7 +75,7 @@ Nos exemplos, "Não PTS" mostra um texto incorreto. "PTS" mostra um texto corret
 - Não PTS: "Procede-se à efetivação do aludido procedimento."
 - PTS: "Faça este procedimento."
 
-**Regra 1.17** **[PT]** **[Hermes]**: Não use preenchimento vazio, saudações de cortesia, clichês de transição ou emojis em texto técnico.
+**Regra 1.17** **[PT]** **[Agentes]**: Não use preenchimento vazio, saudações de cortesia, clichês de transição ou emojis em texto técnico.
 - Não use aberturas de cortesia como "Certamente!", "Com certeza!" ou "Olá!". Escreva a informação técnica diretamente.
 - Não use clichês de transição como "Vale destacar que", "É importante notar que" ou "Cabe ressaltar que". Remova a locução e declare o fato.
 - Não use conclusões genéricas como "Espero ter ajudado!" ou "Em suma". Termine o texto logo após a última instrução técnica.
@@ -276,9 +276,9 @@ Uma advertência mostra um risco de lesão ou de morte de pessoas. Um cuidado mo
 - Coluna 2: Causa provável da falha.
 - Coluna 3: Ação corretiva com verbos no imperativo.
 
-## Seção 11: Protocolo para agentes no Hermes
+## Seção 11: Protocolo para equipes de agentes
 
-**Regra 11.1**: Ao transferir tarefas entre agentes no Hermes (handoff), use a estrutura de quatro campos:
+**Regra 11.1**: Ao transferir tarefas entre agentes (handoff), use a estrutura de quatro campos:
 - **Objetivo**: declare a meta em uma frase direta.
 - **Status**: informe o estado atual da tarefa.
 - **Contexto ou Dados**: liste valores e identificadores técnicos.

@@ -46,7 +46,7 @@ class TestPtsCheck(unittest.TestCase):
         regras = [r for _, r, _ in rep.errors]
         self.assertNotIn("8.1", regras)
 
-    # --- Regra 1.17: Anti-Slop (Hermes / Karpathy) ---
+    # --- Regra 1.17: Anti-Slop ---
 
     def test_slop_abertura_cortesia(self):
         exemplos = [
