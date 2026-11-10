@@ -21,7 +21,11 @@ Este repositório é uma adaptação e evolução para o português do Brasil da
 - Repositório de referência: https://github.com/0xpili/simplified-technical-english
 - Licença original: MIT (Copyright 2026 0xpili)
 
-A adaptação para o português foi realizada por **Gustavo** (@gusthanks) em 2026.
+Gustavo Costa (gusthx, @gusthanks) fez a adaptação para o português em 2026.
+O arquivo `LICENSE` mantém o aviso de copyright de 0xpili, como a licença MIT exige.
+A ferramenta `scripts/pts_check.py` é uma adaptação do `ste_check.py` de 0xpili.
+
+English: this project adapts 0xpili's MIT-licensed `simplified-technical-english` skill to Brazilian Portuguese; `LICENSE` keeps both copyright notices.
 
 ## Vocabulário e Regras em Português
 
